@@ -5,6 +5,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-11-29
+
+### Added
+- Queue keeps finished files for one click re-compress when a Discord limit changes
+- Optional hardware encoder (NVENC, QuickSync) with an automatic fallback
+
+### Changed
+- Bitrate planner accounts for container overhead, so big clips land closer to the limit without going over
+
 ## [1.1.0] - 2026-11-29
 
 ### Changed

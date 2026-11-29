@@ -13,7 +13,7 @@ pub struct AppConfig {
 
 impl Default for AppConfig {
     fn default() -> Self {
-        Self { version: "1.1.0".into(), autosave: true, theme: "dark".into() }
+        Self { version: "1.2.0".into(), autosave: true, theme: "dark".into() }
     }
 }
 
@@ -39,7 +39,7 @@ fn config_path() -> Result<PathBuf, String> {
 }
 
 #[tauri::command]
-fn app_version() -> String { "1.1.0".into() }
+fn app_version() -> String { "1.2.0".into() }
 
 #[tauri::command]
 fn platform_info() -> String {
