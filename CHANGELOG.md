@@ -5,6 +5,16 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-11-29
+
+### Changed
+- Two-pass encoder now resolves target bitrate before opening the file, which fixes a crash on 10-bit HEVC clips
+- Trim thumbnails load in the background, so 4 GB files open without a freeze
+
+### Fixed
+- Clipboard copy on Windows 11 24H2
+- Rare keyframe drift when trimming the first two seconds of a Medal clip
+
 ## [1.0.0] - 2026-11-27
 
 ### Added

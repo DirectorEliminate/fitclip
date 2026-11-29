@@ -61,7 +61,7 @@ No upload, no watermark, no account, no file size cap.
 | **Main features** | Two-pass encode aimed 3% under the limit · automatic resolution and fps · trim strip and frame-accurate cut · Twitch, Medal and YouTube links · result copied to the clipboard · batch queue · H.264, H.265, AV1 |
 | **Bundled tools** | FFmpeg (LGPL/GPL) and yt-dlp (Unlicense); nothing else to install |
 | **Alternative to** | Online video compressors, and HandBrake when all you need is "fit this into X MB" |
-| **Version** | 1.0.0 |
+| **Version** | 1.1.0 |
 
 ## One link in, one file out
 
