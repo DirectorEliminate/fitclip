@@ -23,6 +23,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 ### Changed
 - Bitrate planner accounts for container overhead, so big clips land closer to the limit without going over
 
+## 1.1.1 — 05 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Trim preview loads before the full file is buffered
+- Export keeps source timestamps on long clips
+
 ## [1.1.0] - 2026-11-29
 
 ### Changed
