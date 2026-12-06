@@ -23,6 +23,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 ### Changed
 - Bitrate planner accounts for container overhead, so big clips land closer to the limit without going over
 
+## 1.1.2 — 06 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Trim handles clips with variable frame rate
+- Export keeps audio sync on 4 GB files
+
 ## 1.1.1 — 05 December 2026
 
 A maintenance release.
