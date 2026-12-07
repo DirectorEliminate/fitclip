@@ -23,6 +23,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 ### Changed
 - Bitrate planner accounts for container overhead, so big clips land closer to the limit without going over
 
+## 1.1.3 — 07 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Trim export keeps audio sync on 60 fps clips
+- Clipboard paste works from fullscreen capture tools
+
 ## 1.1.2 — 06 December 2026
 
 A maintenance release.
