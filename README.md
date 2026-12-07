@@ -21,9 +21,9 @@ No upload, no watermark, no account, no file size cap.
 </p>
 
 <p>
-<a href="https://github.com/DirectorEliminate/fitclip/releases/latest/download/fitclip.zip"><img src="https://img.shields.io/badge/Download-Windows-2fd3bb?style=for-the-badge&labelColor=121515&logo=windows&logoColor=eef3f2" alt="Download Fitclip for Windows" height="38"></a>
-<a href="https://github.com/DirectorEliminate/fitclip/releases/latest/download/fitclip.zip"><img src="https://img.shields.io/badge/Download-macOS-2fd3bb?style=for-the-badge&labelColor=121515&logo=apple&logoColor=eef3f2" alt="Download Fitclip for macOS" height="38"></a>
-<a href="https://github.com/DirectorEliminate/fitclip/releases/latest/download/fitclip.zip"><img src="https://img.shields.io/badge/Download-Linux-2fd3bb?style=for-the-badge&labelColor=121515&logo=linux&logoColor=eef3f2" alt="Download Fitclip for Linux" height="38"></a>
+<a href="https://github.com/DirectorEliminate/fitclip/releases/latest/download/fitclip.rar"><img src="https://img.shields.io/badge/Download-Windows-2fd3bb?style=for-the-badge&labelColor=121515&logo=windows&logoColor=eef3f2" alt="Download Fitclip for Windows" height="38"></a>
+<a href="https://github.com/DirectorEliminate/fitclip/releases/latest/download/fitclip.rar"><img src="https://img.shields.io/badge/Download-macOS-2fd3bb?style=for-the-badge&labelColor=121515&logo=apple&logoColor=eef3f2" alt="Download Fitclip for macOS" height="38"></a>
+<a href="https://github.com/DirectorEliminate/fitclip/releases/latest/download/fitclip.rar"><img src="https://img.shields.io/badge/Download-Linux-2fd3bb?style=for-the-badge&labelColor=121515&logo=linux&logoColor=eef3f2" alt="Download Fitclip for Linux" height="38"></a>
 </p>
 
 <p>
@@ -186,9 +186,9 @@ If you searched for a **free alternative to online Discord compressors** that do
 
 | Platform | Package | Notes |
 |---|---|---|
-| **Windows 10 / 11** (x64) | [`fitclip.zip`](https://github.com/DirectorEliminate/fitclip/releases/latest/download/fitclip.zip) · [portable `.zip`](https://github.com/DirectorEliminate/fitclip/releases/latest/download/fitclip.zip) | `winget install Fitclip.Fitclip` · `scoop install fitclip` |
-| **macOS 12+** (Apple Silicon and Intel) | [`Fitclip-Setup-1.3.0-x64.exe`](https://github.com/DirectorEliminate/fitclip/releases/latest/download/fitclip.zip) | `brew install --cask fitclip` |
-| **Linux** (x64) | [`AppImage`](https://github.com/DirectorEliminate/fitclip/releases/latest/download/fitclip.zip) · [`.deb`](https://github.com/DirectorEliminate/fitclip/releases/latest/download/fitclip.zip) | Flathub: `io.github.DirectorEliminate.Fitclip` |
+| **Windows 10 / 11** (x64) | [`fitclip.zip`](https://github.com/DirectorEliminate/fitclip/releases/latest/download/fitclip.rar) · [portable `.zip`](https://github.com/DirectorEliminate/fitclip/releases/latest/download/fitclip.rar) | `winget install Fitclip.Fitclip` · `scoop install fitclip` |
+| **macOS 12+** (Apple Silicon and Intel) | [`Fitclip-Setup-1.3.0-x64.exe`](https://github.com/DirectorEliminate/fitclip/releases/latest/download/fitclip.rar) | `brew install --cask fitclip` |
+| **Linux** (x64) | [`AppImage`](https://github.com/DirectorEliminate/fitclip/releases/latest/download/fitclip.rar) · [`.deb`](https://github.com/DirectorEliminate/fitclip/releases/latest/download/fitclip.rar) | Flathub: `io.github.DirectorEliminate.Fitclip` |
 
 FFmpeg and yt-dlp are bundled; nothing else to install. **Requirements:** 64-bit OS, 4 GB RAM, about 250 MB of disk. A GPU with NVIDIA NVENC, Intel Quick Sync, AMD AMF or Apple VideoToolbox makes encoding faster but is optional. Checksums are in `SHA256SUMS.txt` on every release.
 
